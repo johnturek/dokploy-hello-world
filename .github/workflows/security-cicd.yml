@@ -111,7 +111,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
       - name: Build and publish immutable image
         id: build
-        uses: docker/build-push-action@562e51947939164e4fe808a6eab5101977e509e0
+        uses: docker/build-push-action@701ce7f32c417b7cd6138a18eb2da89f834fa296
         with:
           context: .
           push: true
