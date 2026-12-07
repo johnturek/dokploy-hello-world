@@ -28,7 +28,7 @@ jobs:
         with:
           fetch-depth: 0
       - name: Set up Node.js
-        uses: actions/setup-node@66f83c8206e0997178c8fd7bf1da9efccf5dd388 # v5
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v5
         with:
           node-version: 24
           cache: npm
@@ -79,7 +79,7 @@ jobs:
         with:
           languages: javascript-typescript
       - name: Set up Node.js
-        uses: actions/setup-node@66f83c8206e0997178c8fd7bf1da9efccf5dd388 # v5
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v5
         with:
           node-version: 24
           cache: npm
